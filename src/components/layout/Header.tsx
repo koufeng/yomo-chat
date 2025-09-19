@@ -34,7 +34,7 @@ export default function Header() {
           >
             <span className="font-arboria-medium text-xs leading-[normal] tracking-[0] text-[#14163F] lg:text-sm">
               {/* {translations[currentLanguage].getStarted} */}
-              Get Started
+              Get Started 😈
             </span>
           </Button>
         ) : (
